@@ -126,32 +126,31 @@ section{padding:clamp(6rem,12vw,11rem) 0;position:relative}
 .stat span{display:block;margin-top:.5rem;color:var(--muted);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
 @media(max-width:800px){.stats .wrap{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat{border-bottom:1px solid var(--line)}.stat:nth-child(n+3){border-bottom:0}}
 
-/* featured */
-.feat .grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(2rem,5vw,5rem);align-items:center}
-.feat .copy p{margin-top:1.25rem}
-.feat .tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.75rem}
+/* client stories */
 .tag{font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:.4rem .75rem;border-radius:999px;border:1px solid var(--line)}
-.feat .actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:2.25rem}
-.stage{position:relative;padding:2rem 0 4rem 3rem}
-.stage .main{position:relative;z-index:2}
-.stage .main .core{aspect-ratio:16/10}
-.stage .back{position:absolute;top:0;right:-6%;width:70%;z-index:1;opacity:.55;transform:translateY(-8%) rotate(2deg)}
-.stage .back .core{aspect-ratio:16/10}
-.stage .ph{position:absolute;left:0;bottom:0;width:24%;z-index:3;transform:rotate(-4deg)}
-@media(max-width:900px){.feat .grid{grid-template-columns:1fr}.stage{padding:0 0 3rem 1.5rem}.stage .back{display:none}.stage .ph{width:30%;left:-.5rem}}
-
-/* horizontal selected work */
-.sel{padding-bottom:0}
-.track-wrap{position:relative;overflow:hidden}
-.track{display:flex;gap:2rem;padding:0 var(--pad) 1rem;width:max-content}
-.panel{width:min(72vw,900px);flex:none}
-.panel .frame .core{aspect-ratio:16/10}
-.panel .meta{display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:start;margin-top:1.4rem}
-.panel .n{font-size:.7rem;color:var(--dim);letter-spacing:.1em;margin-bottom:.4rem;font-variant-numeric:tabular-nums}
-.panel p{color:var(--muted);margin-top:.35rem;max-width:50ch;font-weight:300}
-.panel img{transition:transform 1.2s var(--ease)}
-.panel:hover img{transform:scale(1.03)}
-@media(max-width:900px){.track-wrap{overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}.track{padding-bottom:2rem}.panel{width:84vw;scroll-snap-align:center}.panel .meta{grid-template-columns:1fr}}
+.story .top{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end;margin-bottom:2.75rem}
+.story .top h2{margin-top:1.5rem}
+.story .shot{position:relative}
+.story .shot .frame:not(.phone) .core{aspect-ratio:16/9}
+.story .shot .phone{position:absolute;right:5%;bottom:-9%;width:14%}
+.three{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:clamp(4rem,9vw,7rem)}
+.three>div{padding:2rem 2rem 2rem 0;border-right:1px solid var(--line)}
+.three>div+div{padding-left:2rem}
+.three>div:last-child{border-right:0;padding-right:0}
+.three h4{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2);font-weight:500}
+.three p{margin-top:.9rem;font-weight:300;font-size:1.03rem;line-height:1.55}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;margin-top:2.5rem}
+.pair a{display:block}
+.pair .frame{--r:1rem;padding:.3rem;box-shadow:none}
+.pair .core{aspect-ratio:16/10}
+.pair figcaption{font-size:.8rem;opacity:.65;padding:.7rem .35rem 0}
+.story .said{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:end;margin-top:clamp(3rem,6vw,5rem)}
+.story .said p{font-family:var(--serif);font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1.12;letter-spacing:-.02em;max-width:24ch}
+.story .said i{color:var(--accent-2)}
+.story .said cite{display:block;margin-top:1.2rem;font-size:.9rem;font-style:normal;opacity:.7}
+.story .said cite a{text-decoration:underline;text-underline-offset:3px}
+.story .said .btn{justify-self:start}
+@media(max-width:800px){.story .top,.pair,.story .said{grid-template-columns:1fr}.three{grid-template-columns:1fr}.three>div,.three>div+div{padding:1.6rem 0;border-right:0;border-bottom:1px solid var(--line)}.three>div:last-child{border-bottom:0}.story .shot .phone{width:24%;right:3%;bottom:-6%}}
 
 /* grid */
 .filters{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:flex-end}
@@ -174,13 +173,6 @@ section{padding:clamp(6rem,12vw,11rem) 0;position:relative}
 .card:hover .live{opacity:1;transform:none}
 @media(max-width:1000px){.card,.card.wide{grid-column:span 6}}
 @media(max-width:640px){.card,.card.wide{grid-column:span 12}.card .live{opacity:1;transform:none}}
-
-/* phones */
-.phones{overflow:hidden;padding-bottom:0}
-.phones .head{margin-bottom:3rem}
-.ph-row{display:flex;gap:1.6rem;align-items:flex-start;padding:2rem var(--pad) 6rem;width:max-content;will-change:transform}
-.ph-row .frame{width:clamp(180px,17vw,250px);flex:none}
-.ph-row .frame:nth-child(even){margin-top:4rem}
 
 /* day job */
 .job .tools{display:grid;gap:clamp(5rem,10vw,9rem);margin-top:clamp(4rem,8vw,7rem)}
@@ -221,11 +213,6 @@ section{padding:clamp(6rem,12vw,11rem) 0;position:relative}
 @media(max-width:800px){.about .grid{grid-template-columns:1fr}}
 
 /* review */
-.feat .quote{margin-top:1.75rem;padding-left:1.1rem;border-left:1px solid var(--line-2)}
-.feat .quote p{margin:0;font-family:var(--serif);font-size:clamp(1.15rem,1.5vw,1.4rem);line-height:1.35;color:var(--ink)}
-.feat .quote p+p{margin-top:.55rem}
-.quote cite{display:block;margin-top:.7rem;font-style:normal;font-size:.8rem;color:var(--muted);opacity:.7}
-.quote cite a{text-decoration:underline;text-underline-offset:3px}
 .review .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,7rem);align-items:start}
 .review .big{margin-top:1.5rem;font-family:var(--serif);font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1.12;letter-spacing:-.02em;font-weight:400}
 .review .big i{color:var(--accent-2)}
@@ -295,11 +282,10 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
 
 <nav class="nav" id="nav">
   <a class="brand" href="#top">J. Abacherli</a>
-  <a class="l" href="#featured">Featured</a>
-  <a class="l" href="#work">Work</a>
-  <a class="l" href="#dayjob">Day job</a>
-  <a class="l" href="#process">Process</a>
+  <a class="l" href="#clients">Clients</a>
   <a class="l" href="#pricing">Pricing</a>
+  <a class="l" href="#work">More work</a>
+  <a class="l" href="#dayjob">Day job</a>
   <a class="l" href="#about">About</a>
   <a class="btn sm cta" href="#contact">Free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
 </nav>
@@ -330,95 +316,98 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
   </div>
 </section>
 
-<section class="feat" id="featured">
+<section class="story" id="clients">
   <div class="wrap">
-    <div class="grid">
-      <div class="copy">
-        <span class="eyebrow rv">Client work · Real estate</span>
-        <h2 class="rv d1" style="margin-top:1.5rem">Klemm <span class="em">Real Estate</span></h2>
-        <p class="lead rv d2">Jack has sold homes in Tracy for 38 years. His web presence didn't say that. He's a paying client, and this is the site we built together: I built him a home site plus six city-specific seller pages so a homeowner in Mountain House or Lathrop lands on a page that already knows their neighborhood.</p>
-        <blockquote class="quote rv d2"><p>"Joel took six websites and years of listings entirely off my plate. I now manage my listings from my phone, and when Joel says something is done, it is done. The work is first-class, and I recommend him without hesitation."</p><cite>Jack Klemm, Klemm Real Estate · <a href="#review">Read his full review</a></cite></blockquote>
-        <div class="tags rv d3">
-          <span class="tag">Home site</span><span class="tag">Tracy</span><span class="tag">Mountain House</span><span class="tag">Lathrop</span><span class="tag">Manteca</span><span class="tag">River Islands</span><span class="tag">Woodbridge</span><span class="tag">Featured listings</span><span class="tag">YouTube channel report</span>
-        </div>
-        <div class="actions rv d4">
-          <a class="btn" href="https://klemm-real-estate.vercel.app" target="_blank" rel="noopener">Visit the site <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-          <a class="btn ghost" href="https://klemm-mountain-house.vercel.app" target="_blank" rel="noopener">Mountain House page <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-        </div>
+    <div class="top">
+      <div>
+        <span class="eyebrow rv">Client 01 · Real estate · Tracy</span>
+        <h2 class="rv d1">Klemm <span class="em">Real Estate</span></h2>
       </div>
-      <div class="stage rv d1">
-        <div class="frame back" data-plx="-40"><div class="core"><img src="img/klemm-mh.webp" alt="Klemm Real Estate Mountain House seller page" loading="lazy"></div></div>
-        <div class="frame main" data-plx="20"><div class="core"><img src="img/klemm.webp" alt="Klemm Real Estate home page with wind turbines over Tracy hills"></div></div>
-        <div class="frame phone ph" data-plx="70"><div class="core"><img src="img/m-klemm.webp" alt="Klemm Real Estate on a phone" loading="lazy"></div></div>
-      </div>
+      <p class="lead rv d2">Six websites and years of listings, moved onto sites Jack runs from his phone.</p>
+    </div>
+    <div class="shot rv d1">
+      <div class="frame"><div class="core"><img src="img/k-home.webp" alt="Klemm Real Estate home page"></div></div>
+      <div class="frame phone"><div class="core"><img src="img/m-k-home.webp" alt="Klemm Real Estate on a phone" loading="lazy"></div></div>
+    </div>
+    <div class="three">
+      <div class="rv"><h4>The problem</h4><p>Jack has sold homes in Tracy for 38 years. His websites didn't say that. He had six of them and years of listings, and redoing it all felt too big to start.</p></div>
+      <div class="rv d1"><h4>What I built</h4><p>A home site plus six city pages: Tracy, Mountain House, Lathrop, Manteca, River Islands and Woodbridge. A homeowner lands on a page that already knows their neighborhood. I handled the move away from his old website and listing companies. His only job was telling them he was leaving.</p></div>
+      <div class="rv d2"><h4>What happened after</h4><p>Jack adds a listing, marks it pending or sold, and reorders the page from his phone, out in the field. He stopped double-checking my work a long time ago.</p></div>
+    </div>
+    <div class="pair">
+      <figure class="rv"><a href="https://klemm-mountain-house.vercel.app" target="_blank" rel="noopener"><div class="frame"><div class="core"><img src="img/k-mh.webp" alt="Klemm Real Estate Mountain House page" loading="lazy"></div></div></a><figcaption>The Mountain House page. Each town gets its own.</figcaption></figure>
+      <figure class="rv d1"><a href="https://klemm-real-estate.vercel.app/#listings" target="_blank" rel="noopener"><div class="frame"><div class="core"><img src="img/k-listings.webp" alt="Current listings on the Klemm Real Estate home page" loading="lazy"></div></div></a><figcaption>His listings. Jack adds and updates these from his phone.</figcaption></figure>
+    </div>
+    <div class="said rv">
+      <blockquote><p>"When Joel says something is done, it is <i>done.</i>"</p><cite>Jack Klemm, Klemm Real Estate · <a href="#review">Read his full review</a></cite></blockquote>
+      <a class="btn" href="https://klemm-real-estate.vercel.app" target="_blank" rel="noopener">Visit the site <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
     </div>
   </div>
 </section>
 
-<section class="feat" id="eleven-mag">
+<section class="story" id="eleven-mag">
   <div class="wrap">
-    <div class="grid">
-      <div class="copy">
-        <span class="eyebrow rv">Client work · Tattoo shop</span>
-        <h2 class="rv d1" style="margin-top:1.5rem">Eleven Mag <span class="em">Tattoo</span></h2>
-        <p class="lead rv d2">Jason Lawson has been tattooing since 2002, and his Brentwood shop wins Best of Show. The old website didn't show any of it. He's a paying client, and I rebuilt the site around the work: a page for each of his eight artists, a gallery of 165 pieces you can sort by style, and new work from their Instagram added every week.</p>
-        <blockquote class="quote rv d2"><p>"You are killing this website thing. I'm loving everything I'm seeing here."</p><p>"You're doing a great job, I appreciate this."</p><p>"You came in right at the right time."</p><p>"You're like my website angel lol"</p><cite>Jason Lawson, Eleven Mag Tattoo</cite></blockquote>
-        <div class="tags rv d3">
-          <span class="tag">Home site</span><span class="tag">Brentwood</span><span class="tag">Eight artist pages</span><span class="tag">165-piece gallery</span><span class="tag">Sort by style</span><span class="tag">Weekly Instagram updates</span>
-        </div>
-        <div class="actions rv d4">
-          <a class="btn" href="https://elevenmagtattoo.com" target="_blank" rel="noopener">Visit the site <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-          <a class="btn ghost" href="https://elevenmagtattoo.com/gallery.html" target="_blank" rel="noopener">The gallery <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-        </div>
+    <div class="top">
+      <div>
+        <span class="eyebrow rv">Client 02 · Tattoo shop · Brentwood</span>
+        <h2 class="rv d1">Eleven Mag <span class="em">Tattoo</span></h2>
       </div>
-      <div class="stage rv d1">
-        <div class="frame back" data-plx="-40"><div class="core"><img src="img/eleven-jason.webp" alt="Eleven Mag Tattoo artist page for owner Jason Lawson" loading="lazy"></div></div>
-        <div class="frame main" data-plx="20"><div class="core"><img src="img/eleven.webp" alt="Eleven Mag Tattoo home page with a gold logo beside a wall of tattoo photos" loading="lazy"></div></div>
-        <div class="frame phone ph" data-plx="70"><div class="core"><img src="img/m-eleven.webp" alt="Eleven Mag Tattoo on a phone" loading="lazy"></div></div>
-      </div>
+      <p class="lead rv d2">Free preview on a Saturday. Live on Sunday. Still getting better every week.</p>
+    </div>
+    <div class="shot rv d1">
+      <div class="frame"><div class="core"><img src="img/e-home.webp" alt="Eleven Mag Tattoo home page" loading="lazy"></div></div>
+      <div class="frame phone"><div class="core"><img src="img/m-e-jason.webp" alt="Eleven Mag Tattoo on a phone" loading="lazy"></div></div>
+    </div>
+    <div class="three">
+      <div class="rv"><h4>The problem</h4><p>Jason Lawson has been tattooing since 2002, and his Brentwood shop wins Best of Show. The old website showed none of it. In his words, "our last website guy wasn't the best."</p></div>
+      <div class="rv d1"><h4>What I built</h4><p>A page for each of the eight artists, with a short link each one can hand out. A gallery of 165 pieces you can sort by style. A feature on the back piece Jason and Ian Miller tattooed side by side at the NorCal Tattoo Expo.</p></div>
+      <div class="rv d2"><h4>What happened after</h4><p>It keeps moving. New work from the shop's Instagram goes in every Monday. When Jason and Ash placed at the expo, their wins were on the site that same weekend.</p></div>
+    </div>
+    <div class="pair">
+      <figure class="rv"><a href="https://elevenmagtattoo.com" target="_blank" rel="noopener"><div class="frame"><div class="core"><img src="img/e-jason.webp" alt="Jason Lawson's artist page on the Eleven Mag Tattoo site" loading="lazy"></div></div></a><figcaption>Jason's page, with his expo posters up top.</figcaption></figure>
+      <figure class="rv d1"><a href="https://elevenmagtattoo.com/gallery.html" target="_blank" rel="noopener"><div class="frame"><div class="core"><img src="img/e-gallery.webp" alt="The Eleven Mag Tattoo gallery" loading="lazy"></div></div></a><figcaption>The gallery. Pick a style, find a piece, meet the artist.</figcaption></figure>
+    </div>
+    <div class="said rv">
+      <blockquote><p>"You're like my website <i>angel.</i>"</p><cite>Jason Lawson, Eleven Mag Tattoo</cite></blockquote>
+      <a class="btn" href="https://elevenmagtattoo.com" target="_blank" rel="noopener">Visit the site <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
     </div>
   </div>
 </section>
 
-<section class="sel" id="work">
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="top">
+      <span class="eyebrow rv">Pricing</span>
+      <h2 class="rv d1" style="margin-top:1.5rem">Pick how much I take <span class="em">off your plate.</span></h2>
+      <p class="lead rv d2">Every project starts the same way. I build your homepage before you pay. If you don't love it, you owe nothing.</p>
+    </div>
+    <div class="tiers">
+      <div class="tier rv"><h3>Front Door</h3><div class="price">$500<small>one time</small></div><p class="for">I build you a one-page website and fix your Google listing.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>One page, built for phones first: what you do, your hours, how to reach you</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your own .com, first year covered</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Google listing fixed: right hours, real photos, linked to your site</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>14 days of changes by text</span></li></ul><div class="foot"><p class="note">Promises: See It First. Live in 7 Days, or Half Off.</p><a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
+      <div class="tier rv d1"><h3>Front of House</h3><div class="price">$1,500<small>one time</small></div><p class="for">I build the full website, then set up booking and reviews.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Everything in Front Door</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Pages for your services, prices, menu or shop</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A booking or quote button that goes straight to you</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A review card for the counter, plus a ready-made text that asks happy customers for a review</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>3 months of changes by text</span></li></ul><div class="foot"><p class="note">Promises: See It First. Live in 14 Days, or Half Off. Next-Day Changes. Ten Reviews in 90 Days.</p><a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
+      <div class="tier pick rv d2"><h3>Front and Back</h3><div class="price">$5,000<small>one time</small></div><p class="for">I do everything up front, then clean up your books.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Everything in Front of House</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your books cleaned up and moved into simple sheets that sort income and expenses for you</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A one-page numbers report every month for 6 months</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A page for each town you serve</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A photo day at your business</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>6 months of changes by text</span></li></ul><div class="foot"><p class="note">Promises: Everything above, plus Report by the 5th. Live in 30 Days, or Half Off.</p><a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
+      <div class="tier rv d3"><h3>The Whole Business</h3><div class="price">$20,000+<small>one time</small></div><p class="for">I rebuild the whole thing around how you work, then stay on for a full year.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Everything in Front and Back</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A custom website built around how you sell: online ordering, listings, more than one location, or a site for each town you serve</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Up to three custom tools for how you work, like an order pad, a quote calculator or an inventory sheet</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>I move you off any website company you're overpaying, onto a site you own</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your paper records moved into one searchable place</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A photo day every season</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A short promo video for your site and social media</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>The numbers report every month for a year, plus a sit-down every quarter to go over it</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your Google listing and reviews looked after all year</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A year of changes, and you're first in line</span></li></ul><div class="foot"><p class="note">Promises: Everything above, plus $1,000 a Week Late and Busier by Month Six. I take on one of these at a time.</p><a class="btn" href="#contact">Let's talk <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
+    </div>
+    <div class="promises rv"><h3>The promises</h3><p><b>See It First.</b> I build your homepage before you pay. Don't love it, and you owe nothing.</p><p><b>Live on Time, or Half Off.</b> Your site goes live by the date I promise, or you pay half. Your only job: send photos and answers within two days when I ask.</p><p><b>Next-Day Changes.</b> Text me a change and it's done by the next business day. If not, I add a free month of changes.</p><p><b>Ten Reviews in 90 Days.</b> Hand out the card and send the text I give you. If you don't have 10 new Google reviews in 90 days, I keep working on it, free, until you do.</p><p><b>Report by the 5th.</b> Your numbers report is on your phone by the 5th of every month. If not, I add a free month of reports.</p><p><b>$1,000 a Week Late.</b> For every week I miss the launch date, you get $1,000 back.</p><p><b>Busier by Month Six.</b> By month six, Google shows more calls and direction requests from your listing than the same month last year. If not, I work the next six months free.</p></div>
+    <div class="after rv">
+      <h3>Three new projects a month.</h3>
+      <p class="lead">I do this around my day job, so spots are real and they fill. Grab yours with a free preview of your homepage.</p>
+      <a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="range" id="work">
   <div class="wrap">
     <div class="head">
       <div>
-        <span class="eyebrow rv">Selected work · Concept builds</span>
-        <h2 class="rv d1" style="margin-top:1.5rem">Eight I'd put on the <span class="em">wall.</span></h2>
-      </div>
-      <p class="lead rv d2">These are real local businesses I admire, and sites I built for them on my own time to show what they could have. None of them are clients yet. Every one is live, so click through. Scroll sideways.</p>
-    </div>
-  </div>
-  <div class="track-wrap" id="trackWrap">
-    <div class="track" id="track"></div>
-  </div>
-</section>
-
-<section class="range">
-  <div class="wrap">
-    <div class="head">
-      <div>
-        <span class="eyebrow rv">The full shelf · All concept builds</span>
+        <span class="eyebrow rv">More work · Concept builds</span>
         <h2 class="rv d1" style="margin-top:1.5rem">Same hands. <span class="em">Different rooms.</span></h2>
+        <p class="lead rv d2">These are real local businesses I admire, and sites I built for them on my own time to show what they could have. None of them are clients yet. Most are live, so click through.</p>
       </div>
       <div class="filters rv d2" id="filters" role="group" aria-label="Filter projects by industry"></div>
     </div>
     <div class="shelf" id="shelf"></div>
   </div>
-</section>
-
-<section class="phones">
-  <div class="wrap">
-    <div class="head">
-      <div>
-        <span class="eyebrow rv">Mobile first, for real</span>
-        <h2 class="rv d1" style="margin-top:1.5rem">Most customers meet you on a <span class="em">phone.</span></h2>
-      </div>
-      <p class="lead rv d2">So every site is designed at phone width first and only then stretched to a desktop. Tap targets, readable menus, one-thumb booking.</p>
-    </div>
-  </div>
-  <div class="ph-row" id="phRow"></div>
 </section>
 
 <section class="job" id="dayjob">
@@ -463,7 +452,7 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
     <div class="grid">
       <div>
         <span class="eyebrow rv">From a client</span>
-        <div class="big rv d1">"When Joel says something is done, it is <i>done.</i>"</div>
+        <div class="big rv d1">"I have never had to <i>chase him down.</i>"</div>
       </div>
       <blockquote class="body rv d1">
         <p>For years I put off redoing my websites. Managing six sites and years of listings felt like too large a project to take on. Joel stepped in at exactly the right time.</p>
@@ -475,28 +464,6 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
         <p>Joel delivers on what he promises. He gave me full control of my websites without taking time away from my business, and I recommend him without hesitation.</p>
         <cite>Jack Klemm<span>Klemm Real Estate, Tracy, CA</span></cite>
       </blockquote>
-    </div>
-  </div>
-</section>
-
-<section class="pricing" id="pricing">
-  <div class="wrap">
-    <div class="top">
-      <span class="eyebrow rv">Pricing</span>
-      <h2 class="rv d1" style="margin-top:1.5rem">Pick how much I take <span class="em">off your plate.</span></h2>
-      <p class="lead rv d2">Every project starts the same way. I build your homepage before you pay. If you don't love it, you owe nothing.</p>
-    </div>
-    <div class="tiers">
-      <div class="tier rv"><h3>Front Door</h3><div class="price">$500<small>one time</small></div><p class="for">I build you a one-page website and fix your Google listing.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>One page, built for phones first: what you do, your hours, how to reach you</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your own .com, first year covered</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Google listing fixed: right hours, real photos, linked to your site</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>14 days of changes by text</span></li></ul><div class="foot"><p class="note">Promises: See It First. Live in 7 Days, or Half Off.</p><a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
-      <div class="tier rv d1"><h3>Front of House</h3><div class="price">$1,500<small>one time</small></div><p class="for">I build the full website, then set up booking and reviews.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Everything in Front Door</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Pages for your services, prices, menu or shop</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A booking or quote button that goes straight to you</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A review card for the counter, plus a ready-made text that asks happy customers for a review</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>3 months of changes by text</span></li></ul><div class="foot"><p class="note">Promises: See It First. Live in 14 Days, or Half Off. Next-Day Changes. Ten Reviews in 90 Days.</p><a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
-      <div class="tier pick rv d2"><h3>Front and Back</h3><div class="price">$5,000<small>one time</small></div><p class="for">I do everything up front, then clean up your books.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Everything in Front of House</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your books cleaned up and moved into simple sheets that sort income and expenses for you</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A one-page numbers report every month for 6 months</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A page for each town you serve</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A photo day at your business</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>6 months of changes by text</span></li></ul><div class="foot"><p class="note">Promises: Everything above, plus Report by the 5th. Live in 30 Days, or Half Off.</p><a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
-      <div class="tier rv d3"><h3>The Whole Business</h3><div class="price">$20,000+<small>one time</small></div><p class="for">I rebuild the whole thing around how you work, then stay on for a full year.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Everything in Front and Back</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A custom website built around how you sell: online ordering, listings, more than one location, or a site for each town you serve</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Up to three custom tools for how you work, like an order pad, a quote calculator or an inventory sheet</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>I move you off any website company you're overpaying, onto a site you own</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your paper records moved into one searchable place</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A photo day every season</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A short promo video for your site and social media</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>The numbers report every month for a year, plus a sit-down every quarter to go over it</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your Google listing and reviews looked after all year</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A year of changes, and you're first in line</span></li></ul><div class="foot"><p class="note">Promises: Everything above, plus $1,000 a Week Late and Busier by Month Six. I take on one of these at a time.</p><a class="btn" href="#contact">Let's talk <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
-    </div>
-    <div class="promises rv"><h3>The promises</h3><p><b>See It First.</b> I build your homepage before you pay. Don't love it, and you owe nothing.</p><p><b>Live on Time, or Half Off.</b> Your site goes live by the date I promise, or you pay half. Your only job: send photos and answers within two days when I ask.</p><p><b>Next-Day Changes.</b> Text me a change and it's done by the next business day. If not, I add a free month of changes.</p><p><b>Ten Reviews in 90 Days.</b> Hand out the card and send the text I give you. If you don't have 10 new Google reviews in 90 days, I keep working on it, free, until you do.</p><p><b>Report by the 5th.</b> Your numbers report is on your phone by the 5th of every month. If not, I add a free month of reports.</p><p><b>$1,000 a Week Late.</b> For every week I miss the launch date, you get $1,000 back.</p><p><b>Busier by Month Six.</b> By month six, Google shows more calls and direction requests from your listing than the same month last year. If not, I work the next six months free.</p></div>
-    <div class="after rv">
-      <h3>Three new projects a month.</h3>
-      <p class="lead">I do this around my day job, so spots are real and they fill. Grab yours with a free preview of your homepage.</p>
-      <a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
     </div>
   </div>
 </section>
@@ -539,17 +506,15 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
 const CH="https://";
 const SITE=s=>`${CH}${s}.jabach0811.chatgpt.site`;
 const V=s=>`https://${s}.vercel.app`;
-const SELECTED=[
-  {k:"duelers",t:"Duelers Guild",c:"Cards & tabletop shop · Tracy",d:"A game store that sells singles, runs events, and needed a shop that feels like the counter. Deckbuilder, buylist, and saved products.",u:V("duelers-guild")},
-  {k:"hipco",t:"Harrington Process Solutions",c:"Industrial distribution",d:"Ninety branches, 300k products, one phone number. A B2B site that treats a plant manager at 2 a.m. like the customer he is.",u:V("harrington-process-solutions")},
-  {k:"serenity",t:"Serenity Rose Studios",c:"Salon · Manteca",d:"A private hair studio with a soft, warm palette and booking one tap away.",u:SITE("serenity-rose-studios")},
-  {k:"taqueria",t:"Taqueria La Mexicana",c:"Restaurant · Tracy",d:"Three counters, one hometown favorite since 1994. Loud type, real tacos, locations up front.",u:SITE("taqueria-la-mexicana")},
-  {k:"cherry",t:"Novels by Cherry",c:"Author site",d:"Southern fiction for women who bounce back. Dark florals, script logo, a bookshelf that sells.",u:SITE("novels-by-cherry")},
-  {k:"inbloom",t:"In Bloom Tattoo & Piercing",c:"Tattoo studio · Tracy",d:"Blackletter wordmark, artist roster, and a gallery that lets the work speak.",u:V("in-bloom-tattoo")},
-  {k:"pearl",t:"Pearl Theory",c:"Boba & tea",d:"107 drinks, zero boring ones. Illustrated, candy-bright, and a build-your-drink flow.",u:V("pearl-theory-five")},
-  {k:"bill-brim",t:"Bill & Brim",c:"Custom hat bar · Ripon",d:"A hat bar and boutique that books parties. Warm leather tones and a page that sells the experience.",u:V("bill-and-brim")},
-];
 const SHELF=[
+  {k:"duelers",t:"Duelers Guild",c:"Retail",u:V("duelers-guild"),w:1},
+  {k:"hipco",t:"Harrington Process Solutions",c:"Trades & services",u:V("harrington-process-solutions")},
+  {k:"serenity",t:"Serenity Rose Studios",c:"Barbers & beauty",u:SITE("serenity-rose-studios")},
+  {k:"taqueria",t:"Taqueria La Mexicana",c:"Food & drink",u:SITE("taqueria-la-mexicana"),w:1},
+  {k:"cherry",t:"Novels by Cherry",c:"Author",u:SITE("novels-by-cherry")},
+  {k:"inbloom",t:"In Bloom Tattoo & Piercing",c:"Barbers & beauty",u:V("in-bloom-tattoo")},
+  {k:"pearl",t:"Pearl Theory",c:"Food & drink",u:V("pearl-theory-five")},
+  {k:"bill-brim",t:"Bill & Brim",c:"Retail",u:V("bill-and-brim"),w:1},
   {k:"amazing",t:"Amazing Kitchen",c:"Food & drink",u:V("amazing-kitchen")},
   {k:"antojitos",t:"Antojitos de mi Pueblo",c:"Food & drink",u:SITE("antojitos-de-mi-pueblo-home"),w:1},
   {k:"hella",t:"Hella Pie Pizza Co.",c:"Food & drink",u:V("hella-pie-pizza")},
@@ -560,16 +525,25 @@ const SHELF=[
   {k:"honey",t:"Madera's Queen Honey",c:"Food & drink",w:1,u:V("maderas-queen-honey")},
   {k:"tenth",t:"Tenth Street Barber Co.",c:"Barbers & beauty",u:SITE("tenth-street-barber-co-tracy-ca")},
   {k:"tenth-dark",t:"Tenth Street, dark edition",c:"Barbers & beauty",u:V("tenth-street-dark-editorial")},
-  {k:"silent",t:"Silent Standard",c:"Barbers & beauty",u:V("silent-standard-barbershop"),w:1},
   {k:"linework",t:"Linework",c:"Barbers & beauty",u:V("linework-young-barbershop")},
+  {k:"silent",t:"Silent Standard",c:"Barbers & beauty",u:V("silent-standard-barbershop"),w:1},
   {k:"integrity",t:"Integrity Kutz N' Stylez",c:"Barbers & beauty",u:SITE("integrity-kutz-n-stylez")},
   {k:"monkeys",t:"12 Monkeys Tattoos",c:"Barbers & beauty",u:V("12-monkeys-tattoos")},
-  {k:"stroup",t:"The Stroup Law Firm",c:"Law",w:1,u:V("stroup-law-firm")},
+  {k:"louies",t:"Louie's Barbershop",c:"Barbers & beauty"},
   {k:"dangelo",t:"D'Angelo Law",c:"Law",u:V("dangelo-law")},
+  {k:"stroup",t:"The Stroup Law Firm",c:"Law",w:1,u:V("stroup-law-firm")},
   {k:"hem",t:"Hakeem, Ellis & Marengo",c:"Law",u:V("hakeem-ellis-marengo")},
   {k:"jenna",t:"Jenna Marie Diaz",c:"Real estate",u:V("jenna-marie-diaz")},
   {k:"shaly",t:"Shaly Dhanjal",c:"Real estate",u:V("shaly-dhanjal")},
+  {k:"cooper",t:"Cooper Eisenmann Real Estate",c:"Real estate",u:V("cooper-eisenmann-real-estate")},
   {k:"ehmad",t:"Agent4Life Realty",c:"Real estate",w:1,u:V("agent4life-realty")},
+  {k:"eveleth",t:"Steve Eveleth Real Estate",c:"Real estate",u:V("steve-eveleth-real-estate")},
+  {k:"mony",t:"Mony Nop Real Estate Team",c:"Real estate",u:V("mony-nop-real-estate-team")},
+  {k:"rinetti",t:"Rinetti & Co. Realtors",c:"Real estate",u:V("homes-by-rinetti")},
+  {k:"rocha",t:"John Rocha Real Estate Group",c:"Real estate",u:V("john-rocha-real-estate-group")},
+  {k:"tag",t:"TAG Real Estate Team",c:"Real estate",u:V("tag-real-estate-team"),w:1},
+  {k:"fabian",t:"Fabian Moreno",c:"Real estate"},
+  {k:"kimberly",t:"Kimberly Moore Real Estate",c:"Real estate"},
   {k:"closet",t:"My Best Friend's Closet",c:"Retail",u:V("my-best-friends-closet")},
   {k:"miabella",t:"Mia Bella's",c:"Retail",u:V("mia-bellas")},
   {k:"mainstreet",t:"Main Street Music",c:"Retail",u:V("main-street-music")},
@@ -580,39 +554,28 @@ const SHELF=[
   {k:"loud",t:"Loud & Clear Car Audio",c:"Trades & services",u:V("loud-clear-car-audio-shop")},
   {k:"gerodias",t:"Gerodias Family Dentistry",c:"Health",u:SITE("edward-gerodias-dentistry"),w:1},
 ];
-const PHONES=["m-serenity","m-taqueria","m-cherry","m-hipco","m-pearl","m-inbloom","m-bill-brim","m-closet","m-terriquez","m-klemm","m-eleven"];
 const ARROW='<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>';
 const img=(k,alt,lazy=true)=>`<img src="img/${k}.webp" alt="${alt}"${lazy?' loading="lazy"':""} decoding="async">`;
 
 // hero strip
-const stripKeys=[...SELECTED.map(s=>s.k),...SHELF.map(s=>s.k)];
+const stripKeys=SHELF.map(s=>s.k);
 const half=Math.ceil(stripKeys.length/2);
 const mk=keys=>keys.concat(keys).map(k=>`<div class="t">${img(k,"",false)}</div>`).join("");
 rowA.innerHTML=mk(stripKeys.slice(0,half)); rowB.innerHTML=mk(stripKeys.slice(half));
 
-// selected track
-track.innerHTML=SELECTED.map((s,i)=>`<article class="panel">
-  <div class="frame"><div class="core">${img(s.k,s.t,false)}</div></div>
-  <div class="meta"><div><div class="n">${String(i+1).padStart(2,"0")} / ${String(SELECTED.length).padStart(2,"0")} · ${s.c}</div><h3>${s.t}</h3><p>${s.d}</p></div>
-  ${s.u?`<a class="btn ghost sm" href="${s.u}" target="_blank" rel="noopener">See the demo <span class="i">${ARROW}</span></a>`:`<span class="tag">Concept</span>`}</div>
-</article>`).join("");
-
 // shelf + filters
 const cats=["All",...new Set(SHELF.map(s=>s.c))];
 filters.innerHTML=cats.map((c,i)=>`<button class="chip${i?"":" on"}" data-c="${c}">${c}</button>`).join("");
-shelf.innerHTML=SHELF.map(s=>`<a class="card${s.w?" wide":""}" data-c="${s.c}" ${s.u?`href="${s.u}" target="_blank" rel="noopener"`:`href="#work" onclick="return false"`}>
+shelf.innerHTML=SHELF.map(s=>`<${s.u?`a href="${s.u}" target="_blank" rel="noopener"`:"div"} class="card${s.w?" wide":""}" data-c="${s.c}">
   ${s.u?`<span class="btn sm live">Demo <span class="i">${ARROW}</span></span>`:""}
   <div class="frame"><div class="core">${img(s.k,s.t)}</div></div>
-  <div class="cap"><b>${s.t}</b><span>${s.c}</span></div></a>`).join("");
+  <div class="cap"><b>${s.t}</b><span>${s.c}</span></div></${s.u?"a":"div"}>`).join("");
 filters.addEventListener("click",e=>{
   const b=e.target.closest(".chip"); if(!b) return;
   filters.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));
   shelf.querySelectorAll(".card").forEach(c=>c.classList.toggle("off",b.dataset.c!=="All"&&c.dataset.c!==b.dataset.c));
   ScrollTrigger.refresh();
 });
-
-// phones
-phRow.innerHTML=PHONES.map(k=>`<div class="frame phone"><div class="core">${img(k,"")}</div></div>`).join("");
 
 // day job
 const TOOLS=[
@@ -655,19 +618,6 @@ let ly=0;addEventListener("scroll",()=>{const y=scrollY;nav.classList.toggle("hi
 
 // GSAP motion
 if(!reduce){
-  // featured parallax
-  document.querySelectorAll("[data-plx]").forEach(el=>{
-    gsap.fromTo(el,{y:-el.dataset.plx/2},{y:+el.dataset.plx,ease:"none",scrollTrigger:{trigger:el.closest(".feat"),start:"top bottom",end:"bottom top",scrub:.8}});
-  });
-  // horizontal selected work (desktop only)
-  ScrollTrigger.matchMedia({
-    "(min-width: 901px)":()=>{
-      const dist=()=>track.scrollWidth-innerWidth;
-      gsap.to(track,{x:()=>-dist(),ease:"none",scrollTrigger:{trigger:"#trackWrap",start:()=>"top "+Math.max(72,(innerHeight-trackWrap.offsetHeight)/2),end:()=>"+="+dist(),pin:true,scrub:.6,invalidateOnRefresh:true,anticipatePin:1}});
-    }
-  });
-  // phones drift
-  gsap.fromTo(phRow,{x:0},{x:()=>-(phRow.scrollWidth-innerWidth+48),ease:"none",scrollTrigger:{trigger:".phones",start:"top bottom",end:"bottom top",scrub:1,invalidateOnRefresh:true}});
   // hero title subtle lift on scroll
   gsap.to(".hero .wrap",{y:-80,opacity:.35,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
 }
