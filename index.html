@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Joel Abacherli — Website, Google listing, booking and books</title>
-<meta name="description" content="I build the website, fix your Google listing, set up booking, and clean up your books. One person, start to finish, for independent businesses in Tracy and the Central Valley.">
+<title>Site Launch Labs — The website, and everything behind it</title>
+<meta name="description" content="I build the website, then everything behind it: sign-ups, card payments, booking, and the sheets that keep track. One person, start to finish, for independent businesses.">
 <meta name="theme-color" content="#0b0b0c">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Joel Abacherli — Website, Google listing, booking and books">
-<meta property="og:description" content="I build the website, fix your Google listing, set up booking, and clean up your books. One person, start to finish, for independent businesses in Tracy and the Central Valley.">
+<meta property="og:title" content="Site Launch Labs — The website, and everything behind it">
+<meta property="og:description" content="I build the website, then everything behind it: sign-ups, card payments, booking, and the sheets that keep track. One person, start to finish, for independent businesses.">
 <meta property="og:url" content="https://joel-portfolio-gilt.vercel.app/">
 <meta property="og:image" content="https://joel-portfolio-gilt.vercel.app/img/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -150,48 +150,9 @@ section{padding:clamp(6rem,12vw,11rem) 0;position:relative}
 .story .said cite{display:block;margin-top:1.2rem;font-size:.9rem;font-style:normal;opacity:.7}
 .story .said cite a{text-decoration:underline;text-underline-offset:3px}
 .story .said .btn{justify-self:start}
+.story .how{margin-top:clamp(4rem,8vw,6rem);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2);font-weight:500}
+.story .how+.steps{margin-top:1.5rem}
 @media(max-width:800px){.story .top,.pair,.story .said{grid-template-columns:1fr}.three{grid-template-columns:1fr}.three>div,.three>div+div{padding:1.6rem 0;border-right:0;border-bottom:1px solid var(--line)}.three>div:last-child{border-bottom:0}.story .shot .phone{width:24%;right:3%;bottom:-6%}}
-
-/* grid */
-.filters{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:flex-end}
-.chip{font-size:.75rem;padding:.5rem .95rem;border-radius:999px;border:1px solid var(--line-2);color:var(--muted);background:transparent;cursor:pointer;font-family:inherit;transition:all .5s var(--ease)}
-.chip:hover{color:var(--ink);border-color:rgba(255,255,255,.3)}
-.chip.on{background:var(--ink);color:#0b0b0c;border-color:var(--ink)}
-.shelf{display:grid;grid-template-columns:repeat(12,1fr);gap:1.1rem}
-.card{grid-column:span 4;display:block;position:relative;transition:opacity .6s var(--ease),transform .6s var(--ease)}
-.card.wide{grid-column:span 8}
-.card.tall .core{aspect-ratio:4/5}
-.card.off{display:none}
-.card .frame{padding:.35rem;--r:1.25rem}
-.card .core{aspect-ratio:16/10}
-.card img{transition:transform 1.2s var(--ease),filter .8s var(--ease);filter:saturate(.92)}
-.card:hover img{transform:scale(1.045);filter:saturate(1.08)}
-.card .cap{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;padding:.9rem .35rem 0}
-.card .cap b{font-weight:500;letter-spacing:-.015em;font-size:1.02rem}
-.card .cap span{font-size:.7rem;color:var(--dim);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
-.card .live{position:absolute;top:1rem;right:1rem;z-index:2;opacity:0;transform:translateY(6px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
-.card:hover .live{opacity:1;transform:none}
-@media(max-width:1000px){.card,.card.wide{grid-column:span 6}}
-@media(max-width:640px){.card,.card.wide{grid-column:span 12}.card .live{opacity:1;transform:none}}
-
-/* day job */
-.job .tools{display:grid;gap:clamp(5rem,10vw,9rem);margin-top:clamp(4rem,8vw,7rem)}
-.job .books{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,7rem);align-items:start;margin-top:clamp(5rem,10vw,9rem);padding-top:clamp(3rem,6vw,5rem);border-top:1px solid var(--line)}
-.job .books .big{font-family:var(--serif);font-size:clamp(1.9rem,3.4vw,3.2rem);line-height:1.12;letter-spacing:-.02em;font-weight:400}
-.job .books .big i{color:var(--accent-2)}
-.job .books p{color:var(--muted);font-weight:300;font-size:1.05rem}
-.job .books p+p{margin-top:1.1rem}
-@media(max-width:800px){.job .books{grid-template-columns:1fr}}
-.tool{display:grid;grid-template-columns:4fr 8fr;gap:clamp(2rem,5vw,5rem);align-items:center}
-.tool:nth-child(even) .tx{order:2}
-.tool .n{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--accent)}
-.tool h3{margin-top:1rem;font-size:clamp(1.8rem,3vw,2.6rem)}
-.tool p{margin-top:1.2rem;color:var(--muted);font-weight:300;line-height:1.55;max-width:38ch}
-.tool .tag{display:inline-block;margin-top:1.4rem;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
-.tool .frame{transition:transform .9s var(--ease)}
-.tool .frame:hover{transform:translateY(-6px)}
-.tool .core{aspect-ratio:16/10}
-@media(max-width:900px){.tool{grid-template-columns:1fr;gap:1.6rem}.tool:nth-child(even) .tx{order:0}}
 
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
@@ -202,7 +163,7 @@ section{padding:clamp(6rem,12vw,11rem) 0;position:relative}
 .step h3{margin-top:1.4rem;font-size:1.25rem}
 .step p{margin-top:.7rem;color:var(--muted);font-size:.95rem;font-weight:300}
 @media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.step:nth-child(2){border-right:0}.step:nth-child(3){padding-left:0}.step:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:560px){.steps{grid-template-columns:1fr}.step{border-right:0;padding-left:0;border-top:1px solid var(--line)}.step:first-child{border-top:0}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}.step,.step+.step{border-right:0;padding-left:0;border-top:1px solid var(--line)}.step:first-child{border-top:0}}
 
 /* about */
 .about .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,7rem);align-items:start}
@@ -233,38 +194,6 @@ section{padding:clamp(6rem,12vw,11rem) 0;position:relative}
 .contact .mail:hover{color:var(--ink)}
 footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;letter-spacing:.04em}
 
-/* pricing */
-.pricing .top{text-align:center;max-width:48rem;margin:0 auto clamp(2.5rem,5vw,4rem)}
-.pricing .top .lead{margin:1.25rem auto 0}
-.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
-.tier{display:flex;flex-direction:column;padding:1.6rem;border:1px solid var(--line-2);border-radius:1.25rem;background:rgba(255,255,255,.02)}
-.tier.pick{border-color:var(--accent)}
-.tier h3{font-size:1.05rem;letter-spacing:-.01em}
-.tier .price{margin-top:.8rem;font-size:clamp(2rem,2.6vw,2.5rem);font-weight:500;letter-spacing:-.035em;line-height:1}
-.tier .price small{margin-left:.4rem;font-size:.85rem;font-weight:400;letter-spacing:0;color:rgba(242,239,233,.55)}
-.tier .for{margin-top:.9rem;font-size:.92rem;font-weight:300;line-height:1.45}
-.tier ul{list-style:none;margin-top:1.4rem;padding-top:1.4rem;border-top:1px solid var(--line);display:grid;gap:.7rem;font-size:.9rem;font-weight:300;line-height:1.4}
-.tier li{display:grid;grid-template-columns:1rem 1fr;gap:.65rem}
-.tier li svg{width:1rem;height:1rem;margin-top:.1rem;fill:none;stroke:rgba(242,239,233,.45);stroke-width:2.2}
-.tier.pick li svg{stroke:var(--accent)}
-.tier .foot{margin-top:auto;padding-top:1.6rem}
-.tier .note{padding-top:1.2rem;border-top:1px solid var(--line);font-size:.78rem;line-height:1.5;color:rgba(242,239,233,.55)}
-.tier .btn{width:100%;justify-content:space-between;margin-top:1.2rem}
-.tier.pick .btn{background:var(--accent);color:#fff}
-.tier.pick .btn .i{background:rgba(255,255,255,.18)}
-.tier.pick .btn:hover .i{background:#fff;color:var(--accent)}
-.promises{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 4rem;margin-top:clamp(3rem,6vw,5rem)}
-.promises h3{grid-column:1/-1;font-size:clamp(1.4rem,2.2vw,2rem)}
-.promises p{font-weight:300;max-width:52ch}
-.promises b{font-weight:500}
-.pricing .after{margin-top:clamp(3rem,6vw,5rem)}
-.pricing .after h3{font-size:clamp(1.4rem,2.2vw,2rem)}
-.pricing .after p{margin-top:.8rem;font-weight:300;max-width:44ch}
-.pricing .after .btn{margin-top:1.4rem}
-@media(max-width:1100px){.tiers{grid-template-columns:1fr 1fr}}
-@media(max-width:700px){.promises{grid-template-columns:1fr}}
-@media(max-width:640px){.tiers{grid-template-columns:1fr}}
-
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none;filter:none}.intro{display:none}}
 </style>
 </head>
@@ -273,31 +202,29 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
 
 <div class="intro" id="intro" aria-hidden="true">
   <div class="stack">
-    <div class="kicker">Website, Google, booking and books</div>
-    <div class="name" id="introName">Joel Abacherli</div>
+    <div class="kicker">The website, and everything behind it</div>
+    <div class="name" id="introName">Site Launch Labs</div>
     <div class="rule"><i id="rule"></i></div>
   </div>
-  <div class="count">Loading <b id="cnt">00</b> sites</div>
+  <div class="count">Loading <b id="cnt">00</b> clients</div>
 </div>
 
 <nav class="nav" id="nav">
-  <a class="brand" href="#top">J. Abacherli</a>
-  <a class="l" href="#clients">Clients</a>
-  <a class="l" href="#pricing">Pricing</a>
-  <a class="l" href="#work">More work</a>
-  <a class="l" href="#dayjob">Day job</a>
+  <a class="brand" href="#top">Site Launch Labs</a>
+  <a class="l" href="#clients">Work</a>
+  <a class="l" href="#process">How it goes</a>
   <a class="l" href="#about">About</a>
-  <a class="btn sm cta" href="#contact">Free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+  <a class="btn sm cta" href="#contact">Text me <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
 </nav>
 
 <header class="hero" id="top">
   <div class="glow"></div>
   <div class="wrap">
-    <h1 class="rv d1">I build the website, fix your Google listing, set up booking, and <span class="em">clean up your books.</span></h1>
+    <h1 class="rv d1">I build the website, then <span class="em">everything behind it.</span></h1>
     <div class="sub">
-      <p class="lead rv d2">Everything you need to look like the best business in town and run like it. One person, start to finish, for independent businesses in Tracy and the Central Valley.</p>
+      <p class="lead rv d2">Sign-ups, card payments, booking, and the sheets that keep track. One person, start to finish, for independent businesses.</p>
       <div class="actions rv d3">
-        <a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+        <a class="btn" href="#clients">See the work <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
       </div>
     </div>
   </div>
@@ -309,9 +236,9 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
 
 <section class="stats">
   <div class="wrap">
-    <div class="stat rv"><b data-n="50">0</b><span>Sites designed &amp; built</span></div>
-    <div class="stat rv d1"><b data-n="25">0</b><span>Industries covered</span></div>
-    <div class="stat rv d2"><b data-n="6">0</b><span>City sites for one client</span></div>
+    <div class="stat rv"><b>5</b><span>Clients, all live</span></div>
+    <div class="stat rv d1"><b>6</b><span>City sites for one client</span></div>
+    <div class="stat rv d2"><b>3</b><span>Languages on one site</span></div>
     <div class="stat rv d3"><b>1</b><span>Person doing all of it</span></div>
   </div>
 </section>
@@ -320,13 +247,46 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
   <div class="wrap">
     <div class="top">
       <div>
-        <span class="eyebrow rv">Client 01 · Real estate · Tracy</span>
+        <span class="eyebrow rv">Client 01 · Convention · Wheatland</span>
+        <h2 class="rv d1">Forty Mile <span class="em">Tattoo Convention</span></h2>
+      </div>
+      <p class="lead rv d2">The website was the easy part. The real job was selling booths without anyone chasing paperwork.</p>
+    </div>
+    <div class="shot rv d1">
+      <div class="frame"><div class="core"><img src="img/f-home.webp" alt="Forty Mile Tattoo Convention home page" loading="lazy"></div></div>
+      <div class="frame phone"><div class="core"><img src="img/m-f-home.webp" alt="Forty Mile Tattoo Convention on a phone" loading="lazy"></div></div>
+    </div>
+    <div class="three">
+      <div class="rv"><h4>The problem</h4><p>Forty Mile is three days of tattooing at the Hard Rock near Sacramento, with more than 180 artists. Every one of those booths has to be applied for, approved, and paid for.</p></div><div class="rv d1"><h4>What I built</h4><p>Six pages for the public: the show, the artists, the contests, the sponsors, how to visit, and how to apply. Behind them, a booth sales line that runs itself, and a private page where the owners see every application and the running totals.</p></div><div class="rv d2"><h4>What happened after</h4><p>The site went live on November 30. Applications opened the next morning, and the first booth was paid for that same day. The owners approve artists from their phones.</p></div>
+    </div>
+    <h4 class="how rv">How a booth gets sold</h4>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h3>The artist applies</h3><p>Name, Instagram, a profile photo, and four of their best pieces. One form.</p></div>
+      <div class="step rv d1"><div class="n">02</div><h3>The owners tap once</h3><p>An email lands with the photos and two buttons: Approve or Pass.</p></div>
+      <div class="step rv d2"><div class="n">03</div><h3>The artist pays by card</h3><p>They get their own link, agree to the terms, and pay.</p></div>
+      <div class="step rv d3"><div class="n">04</div><h3>The site updates itself</h3><p>The sheet marks them paid, the load-in guide goes out by email, and they show up on the Artists page.</p></div>
+    </div>
+    <div class="pair">
+      <figure class="rv"><a href="https://fortymiletattooconvention.com/apply.html" target="_blank" rel="noopener"><div class="frame"><div class="core"><img src="img/f-apply.webp" alt="The Forty Mile application page" loading="lazy"></div></div></a><figcaption>The application. Five photos and a few lines.</figcaption></figure><figure class="rv d1"><a href="https://fortymiletattooconvention.com/artists.html" target="_blank" rel="noopener"><div class="frame"><div class="core"><img src="img/f-artists.webp" alt="The Forty Mile artists page" loading="lazy"></div></div></a><figcaption>The Artists page. It fills in on its own as booths are paid.</figcaption></figure>
+    </div>
+    <div class="said rv">
+      <blockquote><p style="max-width:30ch">"It's a huge weight and issue now gone. Everything is so <i>smooth</i> now."</p><p style="margin-top:.6em">"I really love the format, <i>brother.</i>"</p><cite>Marvin, Forty Mile Tattoo Convention</cite></blockquote>
+      <a class="btn" href="https://fortymiletattooconvention.com" target="_blank" rel="noopener">Visit the site <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="klemm">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <span class="eyebrow rv">Client 02 · Real estate · Tracy</span>
         <h2 class="rv d1">Klemm <span class="em">Real Estate</span></h2>
       </div>
       <p class="lead rv d2">Six websites and years of listings, moved onto sites Jack runs from his phone.</p>
     </div>
     <div class="shot rv d1">
-      <div class="frame"><div class="core"><img src="img/k-home.webp" alt="Klemm Real Estate home page"></div></div>
+      <div class="frame"><div class="core"><img src="img/k-home.webp" alt="Klemm Real Estate home page" loading="lazy"></div></div>
       <div class="frame phone"><div class="core"><img src="img/m-k-home.webp" alt="Klemm Real Estate on a phone" loading="lazy"></div></div>
     </div>
     <div class="three">
@@ -349,7 +309,7 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
   <div class="wrap">
     <div class="top">
       <div>
-        <span class="eyebrow rv">Client 02 · Tattoo shop · Brentwood</span>
+        <span class="eyebrow rv">Client 03 · Tattoo shop · Brentwood</span>
         <h2 class="rv d1">Eleven Mag <span class="em">Tattoo</span></h2>
       </div>
       <p class="lead rv d2">Free preview on a Saturday. Live on Sunday. Still getting better every week.</p>
@@ -374,58 +334,54 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
   </div>
 </section>
 
-<section class="pricing" id="pricing">
+<section class="story" id="cherry">
   <div class="wrap">
     <div class="top">
-      <span class="eyebrow rv">Pricing</span>
-      <h2 class="rv d1" style="margin-top:1.5rem">Pick how much I take <span class="em">off your plate.</span></h2>
-      <p class="lead rv d2">Every project starts the same way. I build your homepage before you pay. If you don't love it, you owe nothing.</p>
+      <div>
+        <span class="eyebrow rv">Client 04 · Author · Charlotte, NC</span>
+        <h2 class="rv d1">Novels by <span class="em">Cherry</span></h2>
+      </div>
+      <p class="lead rv d2">Three novels, free first chapters, and signed paperbacks, all in one place.</p>
     </div>
-    <div class="tiers">
-      <div class="tier rv"><h3>Front Door</h3><div class="price">$500<small>one time</small></div><p class="for">I build you a one-page website and fix your Google listing.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>One page, built for phones first: what you do, your hours, how to reach you</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your own .com, first year covered</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Google listing fixed: right hours, real photos, linked to your site</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>14 days of changes by text</span></li></ul><div class="foot"><p class="note">Promises: See It First. Live in 7 Days, or Half Off.</p><a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
-      <div class="tier rv d1"><h3>Front of House</h3><div class="price">$1,500<small>one time</small></div><p class="for">I build the full website, then set up booking and reviews.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Everything in Front Door</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Pages for your services, prices, menu or shop</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A booking or quote button that goes straight to you</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A review card for the counter, plus a ready-made text that asks happy customers for a review</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>3 months of changes by text</span></li></ul><div class="foot"><p class="note">Promises: See It First. Live in 14 Days, or Half Off. Next-Day Changes. Ten Reviews in 90 Days.</p><a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
-      <div class="tier pick rv d2"><h3>Front and Back</h3><div class="price">$5,000<small>one time</small></div><p class="for">I do everything up front, then clean up your books.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Everything in Front of House</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your books cleaned up and moved into simple sheets that sort income and expenses for you</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A one-page numbers report every month for 6 months</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A page for each town you serve</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A photo day at your business</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>6 months of changes by text</span></li></ul><div class="foot"><p class="note">Promises: Everything above, plus Report by the 5th. Live in 30 Days, or Half Off.</p><a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
-      <div class="tier rv d3"><h3>The Whole Business</h3><div class="price">$20,000+<small>one time</small></div><p class="for">I rebuild the whole thing around how you work, then stay on for a full year.</p><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Everything in Front and Back</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A custom website built around how you sell: online ordering, listings, more than one location, or a site for each town you serve</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Up to three custom tools for how you work, like an order pad, a quote calculator or an inventory sheet</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>I move you off any website company you're overpaying, onto a site you own</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your paper records moved into one searchable place</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A photo day every season</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A short promo video for your site and social media</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>The numbers report every month for a year, plus a sit-down every quarter to go over it</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Your Google listing and reviews looked after all year</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>A year of changes, and you're first in line</span></li></ul><div class="foot"><p class="note">Promises: Everything above, plus $1,000 a Week Late and Busier by Month Six. I take on one of these at a time.</p><a class="btn" href="#contact">Let's talk <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></div>
+    <div class="shot rv d1">
+      <div class="frame"><div class="core"><img src="img/c-book.webp" alt="Novels by Cherry home page" loading="lazy"></div></div>
+      <div class="frame phone"><div class="core"><img src="img/m-c-book.webp" alt="Novels by Cherry on a phone" loading="lazy"></div></div>
     </div>
-    <div class="promises rv"><h3>The promises</h3><p><b>See It First.</b> I build your homepage before you pay. Don't love it, and you owe nothing.</p><p><b>Live on Time, or Half Off.</b> Your site goes live by the date I promise, or you pay half. Your only job: send photos and answers within two days when I ask.</p><p><b>Next-Day Changes.</b> Text me a change and it's done by the next business day. If not, I add a free month of changes.</p><p><b>Ten Reviews in 90 Days.</b> Hand out the card and send the text I give you. If you don't have 10 new Google reviews in 90 days, I keep working on it, free, until you do.</p><p><b>Report by the 5th.</b> Your numbers report is on your phone by the 5th of every month. If not, I add a free month of reports.</p><p><b>$1,000 a Week Late.</b> For every week I miss the launch date, you get $1,000 back.</p><p><b>Busier by Month Six.</b> By month six, Google shows more calls and direction requests from your listing than the same month last year. If not, I work the next six months free.</p></div>
-    <div class="after rv">
-      <h3>Three new projects a month.</h3>
-      <p class="lead">I do this around my day job, so spots are real and they fill. Grab yours with a free preview of your homepage.</p>
-      <a class="btn" href="#contact">Get my free preview <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+    <div class="three">
+      <div class="rv"><h4>The problem</h4><p>Selena Cherry has written three novels. Her readers needed one place to find them, try one, and buy one straight from her.</p></div><div class="rv d1"><h4>What I built</h4><p>A home page with all three books and where to buy them. The first chapter of each one, free to read. Signed paperbacks ordered straight from Selena. An email list, a news page, and a book club kit.</p></div><div class="rv d2"><h4>How it works now</h4><p>A reader goes from hearing about a book to reading its first chapter in one tap. If they like it, the signed copy and the email list are right there.</p></div>
+    </div>
+    <div class="pair">
+      <figure class="rv"><a href="https://www.novelsbycherry.com" target="_blank" rel="noopener"><div class="frame"><div class="core"><img src="img/c-hey.webp" alt="Selena's welcome note on the Novels by Cherry home page" loading="lazy"></div></div></a><figcaption>Her welcome note, with all three books in hand.</figcaption></figure><figure class="rv d1"><a href="https://www.novelsbycherry.com" target="_blank" rel="noopener"><div class="frame"><div class="core"><img src="img/c-inside.webp" alt="The What you'll find inside section of the Novels by Cherry site" loading="lazy"></div></div></a><figcaption>What a reader will find inside the books.</figcaption></figure>
+    </div>
+    <div class="said rv">
+      <blockquote><p>"You really shouldn't be this <i>good!</i>"</p><cite>Selena Cherry, author</cite></blockquote>
+      <a class="btn" href="https://www.novelsbycherry.com" target="_blank" rel="noopener">Visit the site <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
     </div>
   </div>
 </section>
 
-<section class="range" id="work">
+<section class="story" id="gerodias">
   <div class="wrap">
-    <div class="head">
+    <div class="top">
       <div>
-        <span class="eyebrow rv">More work · Concept builds</span>
-        <h2 class="rv d1" style="margin-top:1.5rem">Same hands. <span class="em">Different rooms.</span></h2>
-        <p class="lead rv d2">These are real local businesses I admire, and sites I built for them on my own time to show what they could have. None of them are clients yet. Most are live, so click through.</p>
+        <span class="eyebrow rv">Client 05 · Dentist · Modesto</span>
+        <h2 class="rv d1">Gerodias <span class="em">Dental</span></h2>
       </div>
-      <div class="filters rv d2" id="filters" role="group" aria-label="Filter projects by industry"></div>
+      <p class="lead rv d2">His first website, in English, Spanish, and Tagalog.</p>
     </div>
-    <div class="shelf" id="shelf"></div>
-  </div>
-</section>
-
-<section class="job" id="dayjob">
-  <div class="wrap">
-    <div class="head">
-      <div>
-        <span class="eyebrow rv">The day job · Transamerica</span>
-        <h2 class="rv d1" style="margin-top:1.5rem">Not just the paint. <span class="em">The engine too.</span></h2>
-      </div>
-      <p class="lead rv d2">By day I'm a data consultant on retirement plan conversions. Fifteen years working with numbers: department-wide audits, millions of dollars reconciled to the penny, and the databases, searches, and dashboards a team leans on every morning. When we needed tools nobody was going to build for us, I built them. Six of them, below. Client data stays at work.</p>
+    <div class="shot rv d1">
+      <div class="frame"><div class="core"><img src="img/g-home.webp" alt="Gerodias Dental home page" loading="lazy"></div></div>
+      <div class="frame phone"><div class="core"><img src="img/m-g-home.webp" alt="Gerodias Dental on a phone" loading="lazy"></div></div>
     </div>
-    <div class="tools" id="tools"></div>
-    <div class="books">
-      <div class="big rv">Which means I can help with your <i>books,</i> too.</div>
-      <div class="rv d1">
-        <p>If the website is the storefront, this is the back office. I've run one for fifteen years, and I can set yours up: spreadsheets that update themselves, a searchable place for your records, numbers that reconcile, and a filing system where you can find anything a year from now.</p>
-        <p>Most designers hand you a pretty front and leave the rest to you. I'd rather build both.</p>
-      </div>
+    <div class="three">
+      <div class="rv"><h4>The problem</h4><p>Dr. Edward Gerodias has cared for patients in Modesto since 2002. He had hundreds of five-star reviews and no website to show them.</p></div><div class="rv d1"><h4>What I built</h4><p>One page with his services, insurance, hours, and directions. The whole thing again in Spanish and again in Tagalog, with a switch at the top. A call button that stays on screen on a phone.</p></div><div class="rv d2"><h4>How it works now</h4><p>A patient reads the site in the language they speak at home, then calls or asks for a visit in one tap. His 4.98 rating from 463 patients is the first thing they see.</p></div>
+    </div>
+    <div class="pair">
+      <figure class="rv"><a href="https://gerodiasdental.com/es/" target="_blank" rel="noopener"><div class="frame"><div class="core"><img src="img/g-es.webp" alt="The Spanish version of the Gerodias Dental site" loading="lazy"></div></div></a><figcaption>The Spanish version.</figcaption></figure><figure class="rv d1"><a href="https://gerodiasdental.com/tl/" target="_blank" rel="noopener"><div class="frame"><div class="core"><img src="img/g-tl.webp" alt="The Tagalog version of the Gerodias Dental site" loading="lazy"></div></div></a><figcaption>The Tagalog version.</figcaption></figure>
+    </div>
+    <div class="said rv">
+      <blockquote><p style="max-width:30ch">"Your web design is well beyond what we see every day. It's amazing the way it <i>unfolds</i> as you open the page."</p><cite>Dr. Edward Gerodias, Gerodias Dental</cite></blockquote>
+      <a class="btn" href="https://gerodiasdental.com" target="_blank" rel="noopener">Visit the site <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
     </div>
   </div>
 </section>
@@ -473,9 +429,9 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
     <div class="grid">
       <div class="big rv">If you run the corner store, you should look as good as the big box. If you sell soda, you should look as good as <i>Coca-Cola.</i></div>
       <div class="rv d1">
-        <p>I'm Joel Abacherli, a designer in Tracy, California. I work with people who learned a trade, got good at it, and had the guts to go into business for themselves. That's the hard part, and they already did it. I take the rest off their plate: the website, the Google listing, the booking, and the books. They run the business. I make it look and run like the best one in town.</p>
-        <p>A note on the work here. Klemm Real Estate and Eleven Mag Tattoo are paying clients. Every other site on this page is a concept I built on my own time for a real local business, because I liked what they do and wanted to show them what they could have. If you see your business here: nobody paid me, I'm not claiming they did, and I'd love to hear from you.</p>
-        <p>The books part isn't new to me: bookkeeping systems, databases, audits, and internal tools. Fifteen years of it. Front end and back end, same person.</p>
+        <p>I'm Joel Abacherli, a designer in Tracy, California. I work with people who learned a trade, got good at it, and had the guts to go into business for themselves. That's the hard part, and they already did it. I take the rest off their plate: the website, and whatever has to happen behind it. Sign-ups, payments, booking, the lists, and the numbers.</p>
+        <p>Everything on this page was built for a real client, and every site is live. Click through.</p>
+        <p>The behind-the-scenes part isn't new to me. I've spent fifteen years working with numbers, records, and the tools a team leans on every day. Front and back, same person.</p>
       </div>
     </div>
   </div>
@@ -488,13 +444,14 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
         <span class="eyebrow">Open for projects</span>
         <h2 style="margin-top:1.5rem">Let's make <span class="em">yours.</span></h2>
         <div class="row2">
-          <a class="btn" href="mailto:jabach811@gmail.com?subject=Website%20project">Email me <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-          <a class="mail" href="mailto:jabach811@gmail.com">jabach811@gmail.com</a>
+          <a class="btn" href="sms:+15102078175">Text me <span class="i"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+          <a class="mail" href="sms:+15102078175">510 207 8175</a>
+          <a class="mail" href="https://www.instagram.com/leveragewithin/" target="_blank" rel="noopener">@leveragewithin on Instagram</a>
         </div>
       </div>
     </div>
     <footer style="margin-top:2rem">
-      <span>© 2026 Joel Abacherli · Tracy, CA</span>
+      <span>© 2026 Site Launch Labs · Joel Abacherli · Tracy, CA</span>
       <span>Designed and built by hand. No templates.</span>
     </footer>
   </div>
@@ -503,92 +460,11 @@ footer{padding:0 0 3rem;color:var(--dim);font-size:.75rem;display:flex;justify-c
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
-const CH="https://";
-const SITE=s=>`${CH}${s}.jabach0811.chatgpt.site`;
-const V=s=>`https://${s}.vercel.app`;
-const SHELF=[
-  {k:"duelers",t:"Duelers Guild",c:"Retail",u:V("duelers-guild"),w:1},
-  {k:"hipco",t:"Harrington Process Solutions",c:"Trades & services",u:V("harrington-process-solutions")},
-  {k:"serenity",t:"Serenity Rose Studios",c:"Barbers & beauty",u:SITE("serenity-rose-studios")},
-  {k:"taqueria",t:"Taqueria La Mexicana",c:"Food & drink",u:SITE("taqueria-la-mexicana"),w:1},
-  {k:"cherry",t:"Novels by Cherry",c:"Author",u:SITE("novels-by-cherry")},
-  {k:"inbloom",t:"In Bloom Tattoo & Piercing",c:"Barbers & beauty",u:V("in-bloom-tattoo")},
-  {k:"pearl",t:"Pearl Theory",c:"Food & drink",u:V("pearl-theory-five")},
-  {k:"bill-brim",t:"Bill & Brim",c:"Retail",u:V("bill-and-brim"),w:1},
-  {k:"amazing",t:"Amazing Kitchen",c:"Food & drink",u:V("amazing-kitchen")},
-  {k:"antojitos",t:"Antojitos de mi Pueblo",c:"Food & drink",u:SITE("antojitos-de-mi-pueblo-home"),w:1},
-  {k:"hella",t:"Hella Pie Pizza Co.",c:"Food & drink",u:V("hella-pie-pizza")},
-  {k:"ellis",t:"Ellis Creamery",c:"Food & drink",u:V("ellis-creamery")},
-  {k:"t4",t:"T4 Tracy",c:"Food & drink",u:V("t4-tracy")},
-  {k:"sisig",t:"Sisig & Boba",c:"Food & drink",u:V("sisig-boba-tracy")},
-  {k:"baristas",t:"Barista's Coffee House",c:"Food & drink",u:V("baristas-coffee-house")},
-  {k:"honey",t:"Madera's Queen Honey",c:"Food & drink",w:1,u:V("maderas-queen-honey")},
-  {k:"tenth",t:"Tenth Street Barber Co.",c:"Barbers & beauty",u:SITE("tenth-street-barber-co-tracy-ca")},
-  {k:"tenth-dark",t:"Tenth Street, dark edition",c:"Barbers & beauty",u:V("tenth-street-dark-editorial")},
-  {k:"linework",t:"Linework",c:"Barbers & beauty",u:V("linework-young-barbershop")},
-  {k:"silent",t:"Silent Standard",c:"Barbers & beauty",u:V("silent-standard-barbershop"),w:1},
-  {k:"integrity",t:"Integrity Kutz N' Stylez",c:"Barbers & beauty",u:SITE("integrity-kutz-n-stylez")},
-  {k:"monkeys",t:"12 Monkeys Tattoos",c:"Barbers & beauty",u:V("12-monkeys-tattoos")},
-  {k:"louies",t:"Louie's Barbershop",c:"Barbers & beauty"},
-  {k:"dangelo",t:"D'Angelo Law",c:"Law",u:V("dangelo-law")},
-  {k:"stroup",t:"The Stroup Law Firm",c:"Law",w:1,u:V("stroup-law-firm")},
-  {k:"hem",t:"Hakeem, Ellis & Marengo",c:"Law",u:V("hakeem-ellis-marengo")},
-  {k:"jenna",t:"Jenna Marie Diaz",c:"Real estate",u:V("jenna-marie-diaz")},
-  {k:"shaly",t:"Shaly Dhanjal",c:"Real estate",u:V("shaly-dhanjal")},
-  {k:"cooper",t:"Cooper Eisenmann Real Estate",c:"Real estate",u:V("cooper-eisenmann-real-estate")},
-  {k:"ehmad",t:"Agent4Life Realty",c:"Real estate",w:1,u:V("agent4life-realty")},
-  {k:"eveleth",t:"Steve Eveleth Real Estate",c:"Real estate",u:V("steve-eveleth-real-estate")},
-  {k:"mony",t:"Mony Nop Real Estate Team",c:"Real estate",u:V("mony-nop-real-estate-team")},
-  {k:"rinetti",t:"Rinetti & Co. Realtors",c:"Real estate",u:V("homes-by-rinetti")},
-  {k:"rocha",t:"John Rocha Real Estate Group",c:"Real estate",u:V("john-rocha-real-estate-group")},
-  {k:"tag",t:"TAG Real Estate Team",c:"Real estate",u:V("tag-real-estate-team"),w:1},
-  {k:"fabian",t:"Fabian Moreno",c:"Real estate"},
-  {k:"kimberly",t:"Kimberly Moore Real Estate",c:"Real estate"},
-  {k:"closet",t:"My Best Friend's Closet",c:"Retail",u:V("my-best-friends-closet")},
-  {k:"miabella",t:"Mia Bella's",c:"Retail",u:V("mia-bellas")},
-  {k:"mainstreet",t:"Main Street Music",c:"Retail",u:V("main-street-music")},
-  {k:"embarc",t:"Embarc Tracy",c:"Retail",w:1,u:V("embarc-tracy")},
-  {k:"terriquez",t:"Terriquez Landscaping",c:"Trades & services",u:V("terriquez-landscaping")},
-  {k:"silva",t:"Silva Ranch",c:"Trades & services",u:V("silva-family-ranch")},
-  {k:"delta",t:"Delta Sierra Mechanical",c:"Trades & services",u:V("delta-sierra-mechanical")},
-  {k:"loud",t:"Loud & Clear Car Audio",c:"Trades & services",u:V("loud-clear-car-audio-shop")},
-  {k:"gerodias",t:"Gerodias Family Dentistry",c:"Health",u:SITE("edward-gerodias-dentistry"),w:1},
-];
-const ARROW='<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg>';
-const img=(k,alt,lazy=true)=>`<img src="img/${k}.webp" alt="${alt}"${lazy?' loading="lazy"':""} decoding="async">`;
+const STRIP=["f-home","k-home","e-home","c-book","g-home","f-apply","k-mh","e-gallery","c-hey","g-es","f-artists","k-listings","e-jason","c-inside","g-tl"];
+const mk=keys=>keys.concat(keys).map(k=>`<div class="t"><img src="img/${k}.webp" alt="" decoding="async"></div>`).join("");
+rowA.innerHTML=mk(STRIP.slice(0,8)); rowB.innerHTML=mk(STRIP.slice(8));
 
-// hero strip
-const stripKeys=SHELF.map(s=>s.k);
-const half=Math.ceil(stripKeys.length/2);
-const mk=keys=>keys.concat(keys).map(k=>`<div class="t">${img(k,"",false)}</div>`).join("");
-rowA.innerHTML=mk(stripKeys.slice(0,half)); rowB.innerHTML=mk(stripKeys.slice(half));
-
-// shelf + filters
-const cats=["All",...new Set(SHELF.map(s=>s.c))];
-filters.innerHTML=cats.map((c,i)=>`<button class="chip${i?"":" on"}" data-c="${c}">${c}</button>`).join("");
-shelf.innerHTML=SHELF.map(s=>`<${s.u?`a href="${s.u}" target="_blank" rel="noopener"`:"div"} class="card${s.w?" wide":""}" data-c="${s.c}">
-  ${s.u?`<span class="btn sm live">Demo <span class="i">${ARROW}</span></span>`:""}
-  <div class="frame"><div class="core">${img(s.k,s.t)}</div></div>
-  <div class="cap"><b>${s.t}</b><span>${s.c}</span></div></${s.u?"a":"div"}>`).join("");
-filters.addEventListener("click",e=>{
-  const b=e.target.closest(".chip"); if(!b) return;
-  filters.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));
-  shelf.querySelectorAll(".card").forEach(c=>c.classList.toggle("off",b.dataset.c!=="All"&&c.dataset.c!==b.dataset.c));
-  ScrollTrigger.refresh();
-});
-
-// day job
-const TOOLS=[
- ["parser","Data Parser","Drop a vendor file, any layout. It detects the source, reads the rows, and hands back a workbook the team can load. Replaced hours of hand-mapping per case.","Internal tool · files to workbook"],
- ["com","COM Dashboard","One board for every plan in onboarding: milestones, checklist progress, what's stuck. Runs locally, no server, sample data shown.","Internal tool · status board"],
- ["guides","Procedure Guides","Four long-form references for conversion, payroll, and prior-recordkeeper work. Each one opens with its own sidebar and stands alone.","Documentation · four guides"],
- ["nbi","NBI Plan Ledger","A desk-level search across plans, consultants, and transition managers. Sort, scan, verify coverage. Sample set shown.","Internal tool · search and cross-reference"],
- ["planner","LMDC Planner","Describe a plan in three fields and it generates the full implementation checklist. Calendar, dashboard, and exports follow from that one intake.","Internal tool · plan intake to checklist"],
- ["wiki","DC Operations Wiki","One hundred sixty-four pages on how the work actually runs, organized by the questions people ask on day one: where do I start, which vendor is this, how do I reverse a transaction.","Documentation · 164 pages"],
-];
-tools.innerHTML=TOOLS.map(([k,t,d,g],i)=>`<div class="tool"><div class="tx"><span class="n rv">0${i+1}</span><h3 class="rv d1">${t}</h3><p class="rv d2">${d}</p><span class="tag rv d2">${g}</span></div><div class="frame rv d1"><div class="core">${img("ta-"+k,t)}</div></div></div>`).join("");
-
-// reveal + counters (ScrollTrigger, works without IntersectionObserver)
+// reveal (ScrollTrigger, works without IntersectionObserver)
 gsap.registerPlugin(ScrollTrigger);
 // smooth anchor jumps in JS: CSS scroll-behavior:smooth makes ScrollTrigger mis-measure mid-page
 document.addEventListener("click",e=>{
@@ -596,10 +472,7 @@ document.addEventListener("click",e=>{
   const t=document.querySelector(a.getAttribute("href")); if(!t) return;
   e.preventDefault(); t.scrollIntoView({behavior:reduce?"auto":"smooth"}); history.pushState(null,"",a.getAttribute("href"));
 });
-const runCount=el=>{const n=+el.dataset.n,t0=performance.now();
-  const tick=t=>{const p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+(p===1?"+":"");if(p<1)requestAnimationFrame(tick);};requestAnimationFrame(tick);};
 document.querySelectorAll(".rv").forEach(el=>ScrollTrigger.create({trigger:el,start:"top 94%",once:true,onEnter:()=>el.classList.add("in")}));
-document.querySelectorAll("[data-n]").forEach(el=>ScrollTrigger.create({trigger:el,start:"top 85%",once:true,onEnter:()=>runCount(el)}));
 
 // intro
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -608,7 +481,7 @@ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
   const n=document.getElementById("introName");
   n.innerHTML=[...n.textContent].map((ch,i)=>`<span style="animation-delay:${.05+i*.045}s">${ch}</span>`).join("");
   const c=document.getElementById("cnt"),r=document.getElementById("rule"),t0=performance.now();
-  const tick=t=>{const p=Math.min(1,(t-t0)/1500),e=1-Math.pow(1-p,3);c.textContent=String(Math.round(50*e)).padStart(2,"0");r.style.transform=`scaleX(${e})`;if(p<1)requestAnimationFrame(tick);};
+  const tick=t=>{const p=Math.min(1,(t-t0)/1500),e=1-Math.pow(1-p,3);c.textContent=String(Math.round(5*e)).padStart(2,"0");r.style.transform=`scaleX(${e})`;if(p<1)requestAnimationFrame(tick);};
   requestAnimationFrame(tick);
   setTimeout(()=>{intro.classList.add("out");document.body.classList.remove("locked");setTimeout(()=>intro.remove(),1250);},1900);
 })();
